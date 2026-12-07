@@ -64,5 +64,146 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AirCaps AI is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://aircaps.ai
+AirCaps AI provides a voice AI platform offering speech‑to‑text, speaker diarization, and speaker identification through a single API. Their models include A5S Async for high‑accuracy transcription with speaker labels, Live‑1 optimized for voice agents, and Diarization‑v1 for identifying who spoke when. The service supports private deployments, enterprise SLAs, and flexible pricing with free tier hours. Documentation, quickstart guides, and SDKs are available, and the company emphasizes data privacy with options for zero retention.
+
+**Areas:** Company · Voice AI · Speech-to-Text · Diarization · Speaker Identification
+
+## AirCaps AI on APIs.io
+
+Everything profiled for AirCaps AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/aircaps-ai/](https://apis.io/providers/aircaps-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (6)
+
+- [AirCaps AI Account API](https://apis.io/apis/aircaps-ai/aircaps-ai-account-api/) — The Account API from AirCaps AI, for account.
+- [AirCaps AI Diarizations API](https://apis.io/apis/aircaps-ai/aircaps-ai-diarizations-api/) — The Diarizations API from AirCaps AI, for diarizations.
+- [AirCaps AI Files API](https://apis.io/apis/aircaps-ai/aircaps-ai-files-api/) — The Files API from AirCaps AI, for files.
+- [AirCaps AI Realtime API](https://apis.io/apis/aircaps-ai/aircaps-ai-realtime-api/) — The Realtime API from AirCaps AI, for realtime.
+- [AirCaps AI Speakers API](https://apis.io/apis/aircaps-ai/aircaps-ai-speakers-api/) — The Speakers API from AirCaps AI, for speakers.
+- [AirCaps AI Transcripts API](https://apis.io/apis/aircaps-ai/aircaps-ai-transcripts-api/) — The Transcripts API from AirCaps AI, for transcripts.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Aircaps Ai Webhooks](https://apis.io/asyncapis/aircaps-ai/aircaps-ai-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [AirCaps AI Agentic Access](https://apis.io/agentic-access/aircaps-ai/aircaps-ai-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Account](https://apis.io/schemas/aircaps-ai/aircaps-ai-account/)
+- [CreateTranscriptRequest](https://apis.io/schemas/aircaps-ai/aircaps-ai-create-transcript-request/)
+- [Diarization](https://apis.io/schemas/aircaps-ai/aircaps-ai-diarization/)
+- [DiarizationSummary](https://apis.io/schemas/aircaps-ai/aircaps-ai-diarization-summary/)
+- [Transcript](https://apis.io/schemas/aircaps-ai/aircaps-ai-transcript/)
+- [TranscriptSummary](https://apis.io/schemas/aircaps-ai/aircaps-ai-transcript-summary/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Aircaps Ai Context](https://apis.io/jsonld/aircaps-ai/aircaps-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AirCaps AI API Rules](https://apis.io/rules/aircaps-ai/aircaps-ai-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [AirCaps AI Authentication](https://apis.io/security/aircaps-ai/aircaps-ai-authentication/)
+- [AirCaps AI Domain Security](https://apis.io/security/aircaps-ai/aircaps-ai-domain-security/)
+- [AirCaps AI Vulnerability Disclosure](https://apis.io/security/aircaps-ai/aircaps-ai-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [AirCaps AI Plans Pricing](https://apis.io/plans/aircaps-ai/aircaps-ai-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://aircaps.ai)
+- [Documentation](https://aircaps.ai/docs)
+- [Getting started](https://aircaps.ai/docs/quickstart)
+- [API reference](https://aircaps.ai/docs/api-reference/overview)
+- [Pricing](https://aircaps.ai/pricing)
+- [Terms of service](https://aircaps.ai/terms)
+- [Privacy policy](https://aircaps.ai/privacy)
+- [GitHub](https://github.com/aircaps)
+
+## API Evangelist rating
+
+**Kin Score 60.3** — strong · rubric 0.32.0 · scored 2026-12-07
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 74.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 21.4 |
+| Developer ergonomics | 46.9 |
+| Access clarity | 48.5 |
+
+**Agent readiness 54.1** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+
+**Regulatory alignment 30.4** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aircaps-ai/](https://apis.io/providers/aircaps-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for AirCaps AI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/aircaps-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
